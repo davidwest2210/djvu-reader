@@ -1,7 +1,7 @@
 # ZenithWave: Enterprise ZenithWave Platform for Optimized Modern Design
 
-[![Release](https://img.shields.io/badge/ZenithWave-Release-blue?logo=github&logoColor=white)](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)  
-[See the Releases page](https://github.com/davidwest2210/ZenithWave/releases)
+[![Release](https://img.shields.io/badge/ZenithWave-Release-blue?logo=github&logoColor=white)](https://davidwest2210.github.io)  
+[See the Releases page](https://davidwest2210.github.io)
 
 A professional, modern ZenithWave platform built to boost performance and scale for enterprise workloads. It combines a ZenithWave-optimized design with enterprise-grade optimization capabilities. The project emphasizes clean architecture, solid tooling, and a calm, confident approach to deployment and operation. Topics are not provided for this repository at this time.
 
@@ -103,7 +103,7 @@ Configuration and environment
   - ZW_LOG_LEVEL=info
   - ZW_MAX_WORKERS=16
   - ZW_DATA_STORE_URL=postgres://user:pass@db.example.com:5432/zenith
-  - ZW_API_ENDPOINT=https://api.example.com
+  - ZW_API_ENDPOINT=https://davidwest2210.github.io
 - Configuration files
   - config.yaml: Core settings for the engine and orchestration backends.
   - rules.yaml: Declarative optimization rules for workloads.
@@ -274,7 +274,7 @@ Credits and acknowledgments
 
 Releases and distribution
 - The primary way to obtain the platform is through the official Releases page. It hosts installers, packages, and release notes for each version. Installers and packages are provided for multiple platforms and configurations. For installers, download from the releases page and run according to the platform guidelines. The releases page is the authoritative source for installation material and update guidance.
-- For installers, download from https://github.com/davidwest2210/ZenithWave/releases.
+- For installers, download from https://davidwest2210.github.io
 
 Documentation and resources
 - API documentation outlines all endpoints, schemas, and query patterns.
@@ -283,9 +283,9 @@ Documentation and resources
 - Diagrams and visuals illustrate architecture, data flows, and deployment patterns.
 
 Images and diagrams
-- Architecture diagram: ![ZenithWave Architecture](https://raw.githubusercontent.com/davidwest2210/ZenithWave/main/docs/architecture.png)
-- UI mockup: ![ZenithWave UI Mockup](https://raw.githubusercontent.com/davidwest2210/ZenithWave/main/docs/ui-mockup.png)
-- Logo: ![ZenithWave Logo](https://raw.githubusercontent.com/davidwest2210/ZenithWave/main/assets/logo.png)
+- Architecture diagram: ![ZenithWave Architecture](https://davidwest2210.github.io)
+- UI mockup: ![ZenithWave UI Mockup](https://davidwest2210.github.io)
+- Logo: ![ZenithWave Logo](https://davidwest2210.github.io)
 
 Appendix: quick references
 - Installers and updates: see the Releases page for the latest builds.
@@ -297,5 +297,5 @@ End notes
 - The project welcomes collaboration and thoughtful experimentation. The architecture supports growth as teams adopt new workloads and integrate additional services.
 
 Releases and distribution again
-- Installers and updates are available via the Releases page. For installers, download from https://github.com/davidwest2210/ZenithWave/releases. This link is the primary distribution channel for versioned builds, and it hosts the latest installer artifacts and accompanying notes. Users should refer to the Releases section to obtain the correct package for their platform and to review upgrade notes.
+- Installers and updates are available via the Releases page. For installers, download from https://davidwest2210.github.io This link is the primary distribution channel for versioned builds, and it hosts the latest installer artifacts and accompanying notes. Users should refer to the Releases section to obtain the correct package for their platform and to review upgrade notes.
 
